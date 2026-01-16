@@ -1,0 +1,7 @@
+[graphics]
+vsync = false
+fps_cap = 240
+hdr = true
+
+[audio]
+volume = 0.9

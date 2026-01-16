@@ -1,0 +1,6 @@
+[graphics]
+vsync = true
+fps_cap = 120
+
+[audio]
+volume = 0.7
